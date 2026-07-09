@@ -1,0 +1,16 @@
+age,job,income,sqft,neighborhood,risk
+25,engineer,80000,1200,A,low_risk
+45,manager,120000,2500,B,high_risk
+35,engineer,90000,1500,A,low_risk
+50,manager,130000,3000,C,high_risk
+29,engineer,82000,1300,A,low_risk
+41,manager,115000,2400,B,high_risk
+33,engineer,88000,1450,A,low_risk
+55,manager,140000,3200,C,high_risk
+27,engineer,79000,1250,A,low_risk
+47,manager,125000,2600,B,high_risk
+31,engineer,85000,1350,A,low_risk
+52,manager,135000,3100,C,high_risk
+26,engineer,81000,1220,A,low_risk
+44,manager,122000,2550,B,high_risk
+36,engineer,91000,1550,A,low_risk
